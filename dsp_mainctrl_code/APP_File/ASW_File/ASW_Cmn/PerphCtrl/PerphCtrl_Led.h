@@ -47,7 +47,7 @@
 //==============================================================================================
 /* LED Macro Definition */
 #define LED_TOG_DSP_BOOT    1U                      ///< Led Toggle in Boot state    - 200ms
-#define LED_TOG_DSP_APP     10U                     ///< Led Toggle in APP state     - 1s
+#define LED_TOG_DSP_APP     9U                     ///< Led Toggle in APP state     - 1s
 #define LED_TOG_FLT         5U                      ///< Led Toggle in Fault state   - 500ms
 #define LED_TOG_STB         10U                     ///< Led Toggle in Standby state - 1s
 #define LED_TOG_RUN         20U                     ///< Led Toggle in run state     - 2s

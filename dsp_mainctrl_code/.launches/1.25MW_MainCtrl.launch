@@ -38,7 +38,7 @@
 <stringAttribute key="com.ti.ccstudio.debug.debugModel.ATTR_PROJECT.TMS320F28377D.ccxml.Texas Instruments XDS100v3 USB Debug Probe_0/C28xx_CPU2" value="1.25MW_MainCtrl"/>
 <stringAttribute key="com.ti.ccstudio.debug.debugModel.ATTR_TARGET_CONFIG" value="${target_config_active_default:1.25MW_MainCtrl}"/>
 <stringAttribute key="com.ti.ccstudio.debug.debugModel.MRU_PROGRAM.28377D.ccxml.Texas Instruments XDS100v3 USB Debug Probe/C28xx_CPU1" value="D:\SST\code\2025_12_31_2\dsp_mainctrl\Debug\1.25MW_MainCtrl.out"/>
-<stringAttribute key="com.ti.ccstudio.debug.debugModel.MRU_PROGRAM.NewTargetConfiguration.ccxml.Texas Instruments XDS100v3 USB Debug Probe_0/C28xx_CPU1" value="D:\1.25MW SST\05_git\dsp_mainctrl\dsp_mainctrl_code\Debug\1.25MW_MainCtrl.out"/>
+<stringAttribute key="com.ti.ccstudio.debug.debugModel.MRU_PROGRAM.NewTargetConfiguration.ccxml.Texas Instruments XDS100v3 USB Debug Probe_0/C28xx_CPU1" value="D:\2.5MW_SST\02_mygit\SST_2500\SST_2500_DSP\dsp_mainctrl_code\Debug\1.25MW_MainCtrl.out"/>
 <stringAttribute key="com.ti.ccstudio.debug.debugModel.MRU_PROGRAM.TMS320F28377D.ccxml.Texas Instruments XDS100v3 USB Debug Probe_0/C28xx_CPU1" value="D:\1.25MW SST\git\dsp_mainctrl\Debug\1.25MW_MainCtrl.out"/>
 <stringAttribute key="com.ti.ccstudio.debug.debugModel.MRU_PROGRAM.TMS320F28377D.ccxml.Texas Instruments XDS100v3 USB Debug Probe_0/C28xx_CPU2" value="D:\SST\code\2025_12_31_2\dsp_mainctrl\Debug\1.25MW_MainCtrl.out"/>
 <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
